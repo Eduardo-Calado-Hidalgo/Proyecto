@@ -1,0 +1,34 @@
+﻿<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+
+<header class="app-header">
+  <div class="app-header__inner container">
+    <a class="app-brand" th:href="@{/}">
+      <span class="app-brand__badge">P</span>
+      <span>PreguntasApp</span>
+    </a>
+
+    <button class="app-nav-toggle" id="navToggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="primaryNav">
+      &#9776;
+    </button>
+
+    <nav class="app-nav" id="primaryNav" aria-label="Navegacion principal">
+      <a class="app-nav__link" th:href="@{/}">Inicio</a>
+      <a class="app-nav__link" th:href="@{/temas}">Temas</a>
+      <a class="app-nav__link" th:href="@{/test}">Test</a>
+      <a class="app-nav__link" th:href="@{/resultados}">Resultados</a>
+      <a class="app-nav__link" th:href="@{/ayuda}">Ayuda</a>
+    </nav>
+
+    <div class="app-header__actions">
+      <button class="icon-btn" id="themeToggle" type="button" aria-pressed="false">
+        <span id="themeToggleText">Modo oscuro</span>
+      </button>
+      <a class="btn primary" th:href="@{/admin}">Admin</a>
+    </div>
+  </div>
+</header>
+
+</body>
+</html>
